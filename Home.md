@@ -1,0 +1,35 @@
+## Slow motion roller coaster with hot wheels tracks
+
+### Realistic model
+3D model of cars somewhere...Would like several of them connected eventually.
+
+### Realistic motion
+Use accelerometer, maybe gyroscope and use gravity at 1/16 or whatever. Also put down colored sticky things that the camera or color sensor pick up on to slow down, speed up, etc.
+
+All pins on ESP32 support i2c, great.
+
+### Mounting track
+Off the shelf pipe? 
+  * Duplos and legos break too easily with strain at top. Knex works, but seems too flexible and too long to set up?
+Want tightenable ball and socket so it's orientable, strong, and lasts a while hopefully. 
+  * https://www.thingiverse.com/thing:5161432, or original. https://www.thingiverse.com/thing:2069128
+  * Want to modify so it works for PVC pipe.
+
+### Camera streaming
+There are some good ESP32 projects, and the latency is great! (<100ms). I've tested with an action cam, and it's more like 200ms.
+
+https://www.reddit.com/r/esp32/comments/mz6bnx/esp32_camera_fpv/. References this apparently good talk: https://media.ccc.de/v/36c3-10630-wifibroadcast. Project (https://befinitiv.wordpress.com/wifibroadcast-analog-like-transmission-of-live-video-data/); https://github.com/jeanlemotan/esp32-cam-fpv
+
+### Power
+Super capacitor? Wonder how long it would last with a stepper motor. Don't really want to be swapping coin cell batteries...
+  * Ah = Farads * DeltaVolts / 3600. From: https://ivoras-electronics.tumblr.com/post/145113251107/converting-farads-to-mah
+  * So 5F * 1.5V / 3600 * 1000 = 2mAh. But I don't need one hour! I need seconds. Jury-rigging, 500mA for 15 seconds. Not so bad!
+
+### Motor
+I am liking a cheap stepper motor, potentially removing gears and microstepping it when needed, but still able to speed it up to fast speed (no gear reduction). Don't need a lot of torque, and would like it cheap so lots of people can implement it.
+  * https://luni64.github.io/TeensyStep/, how to do it on an arduino: https://forum.arduino.cc/t/help-microstepping/87623
+  * Or use the 5V motor driver that you bought. TMC2208 is 4.5V minimum and way less noise than A4988 supposedly, great!
+
+Not sure how powerful the cheap and small ones will be. Just gotta try it out.
+
+Need braking, so it rules most direct drive dc motors out unless they are geared and have position feedback.
