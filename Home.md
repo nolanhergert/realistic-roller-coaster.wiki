@@ -13,7 +13,7 @@ Off the shelf pipe?
   * Duplos and legos break too easily with strain at top. Knex works, but seems too flexible and too long to set up?
 Want tightenable ball and socket so it's orientable, strong, and lasts a while hopefully. 
   * https://www.thingiverse.com/thing:5161432, or original. https://www.thingiverse.com/thing:2069128
-  * Want to modify so it works for PVC pipe. Final parts with 3/4" PVC pipe is way too thick with enough strength. Even with 1/2" pipe. Final version should use thinner pipe, like TAP plastics clear. Or, attach them to end of rulers, but need to add more stuff for 3d print (no threading allowed).
+  * Want to modify so it works for PVC pipe. Final parts with 3/4" PVC pipe is way too thick with enough strength. Even with 1/2" pipe. Final version should use thinner pipe, like TAP plastics clear. Needs to be strong though, and not that flexible. Or, attach them to end of rulers, but need to add more stuff for 3d print (no threading allowed).
 
 ### Camera streaming
 There are some good ESP32 projects, and the latency is great! (<100ms). I've tested with an action cam, and it's more like 200ms.
