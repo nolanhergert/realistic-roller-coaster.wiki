@@ -1,5 +1,10 @@
 ## Slow motion roller coaster with hot wheels tracks
 
+### Weights
+  * 9g ESP32-CAM
+  * 2g motor
+  * supercap? Need 8v w/ 100ma per coil, although might be able to get a lower voltage driver.
+
 ### Realistic model
 3D model of cars somewhere...Would like several of them connected eventually.
 
