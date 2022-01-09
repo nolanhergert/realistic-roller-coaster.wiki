@@ -40,7 +40,7 @@ I am liking a cheap stepper motor, potentially removing gears and microstepping 
   * Micro stepper motor datasheet! Hard to find... http://www.micro-steppermotor.com/sale-11879303-8mm-micro-stepper-motor-2-phase-4-wire-mini-stepper-motor-with-copper-gear-for-camera-lenses-pm08.html. 3.3V max?! But can apparently overdrive them if you limit the current and check temps. Allows faster motion. Read the datasheet and maybe try tomorrow. They are bipolar motors, the more complicated (but stronger) kind.
   * https://luni64.github.io/TeensyStep/, how to do it on an arduino: https://forum.arduino.cc/t/help-microstepping/87623
   * Or use the 5V motor driver that you bought. TMC2208 is 4.5V minimum and way less noise than A4988 supposedly, great!
-  * 
+  * Drive two stepper motors from a single driver? https://www.instructables.com/Driving-Multiple-Stepper-Motors-From-a-Single-Driv/
 
 Not sure how powerful the cheap and small ones will be. Just gotta try it out.
 
