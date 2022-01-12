@@ -1,7 +1,5 @@
 ## Slow motion roller coaster with hot wheels tracks
 
-### 
-
 ### Weights
   * 9g ESP32-CAM
   * 2g motor
@@ -45,3 +43,6 @@ I am liking a cheap stepper motor, potentially removing gears and microstepping 
 Not sure how powerful the cheap and small ones will be. Just gotta try it out.
 
 Need braking, so it rules most direct drive dc motors out unless they are geared and have position feedback.
+
+### Tires
+Need traction, and have it last in the face of long term dust. The regular tires are not sufficient. Try rubber cement, or something like draw grip but less thick and no holes.
