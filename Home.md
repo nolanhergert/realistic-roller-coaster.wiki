@@ -8,6 +8,10 @@
 ### Realistic model
 3D model of cars somewhere...Would like several of them connected eventually.
 
+For prototyping, matchbox and hot wheels are not the way to go actually! Hard to remove rivets, and they don't have flat "insides" of the car I think. https://www.youtube.com/watch?v=UqW1rNJGJYM
+
+Better are these simple dollar tree car with launcher, just screws to remove and flat bottom.
+
 ### Realistic motion
 Use accelerometer, maybe gyroscope and use gravity at 1/16 or whatever. Also put down colored sticky things that the camera or color sensor pick up on to slow down, speed up, etc.
 
