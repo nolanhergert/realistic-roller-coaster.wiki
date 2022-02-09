@@ -1,5 +1,7 @@
 ## Slow motion roller coaster with hot wheels tracks
 
+[![3D Printed Powered Roller Coaster](https://img.youtube.com/vi/jkkf6wcAqkc/0.jpg)](https://youtu.be/jkkf6wcAqkc?t=387)
+
 ### Weights
   * 9g ESP32-CAM
   * 2g motor
