@@ -52,3 +52,6 @@ Need braking, so it rules most direct drive dc motors out unless they are geared
 
 ### Tires
 Need traction, and have it last in the face of long term dust. The regular tires are not sufficient. Try rubber cement, or something like draw grip but less thick and no holes.
+  * Increase traction using magnets, especially when upside down.
+  * Heat shrink on tires?
+  * Tacky grip tape (like for tennis rackets) on track? Might lose tackiness over time though, get dusty. Would need black version.
