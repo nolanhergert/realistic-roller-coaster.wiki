@@ -50,6 +50,9 @@ Not sure how powerful the cheap and small ones will be. Just gotta try it out.
 
 Need braking, so it rules most direct drive dc motors out unless they are geared and have position feedback.
 
+#### Anki Drive
+https://www.microcontrollertips.com/teardown-inside-anki-overdrive-racecar-set/
+
 ### Tires
 Need traction, and have it last in the face of long term dust. The regular tires are not sufficient. Try rubber cement, or something like draw grip but less thick and no holes.
   * Increase traction using magnets, especially when upside down.
