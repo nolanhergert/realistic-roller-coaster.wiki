@@ -39,6 +39,12 @@ Super capacitor? Wonder how long it would last with a stepper motor. Don't reall
     * Polulu's list, but really want something from JLCPCB. https://www.pololu.com/category/120/stepper-motor-drivers
     * 2X DRV8832 (or DRV8833, but can't get on JLCPCB)? Don't need crazy stepping when low down, just 1/2 or maybe 1/4 stepping that's it. Need your own sense resistors or a potentiometer though!
 
+Wifi is going to suck 100mA. CPU is only 3-20ma.
+
+#### Boost converter
+TD8228 or ME2188 (on JLCPCB), but just try switching regulator from USB power banks things first. See how long it lasts! Reduce voltage too to 3.3 using resistor, I think. 
+
+
 ### Motor
 I am liking a cheap stepper motor, potentially removing gears and microstepping it when needed, but still able to speed it up to fast speed (no gear reduction). Don't need a lot of torque, and would like it cheap so lots of people can implement it.
   * Micro stepper motor datasheet! Hard to find... http://www.micro-steppermotor.com/sale-11879303-8mm-micro-stepper-motor-2-phase-4-wire-mini-stepper-motor-with-copper-gear-for-camera-lenses-pm08.html. 3.3V max?! But can apparently overdrive them if you limit the current and check temps. Allows faster motion. Read the datasheet and maybe try tomorrow. They are bipolar motors, the more complicated (but stronger) kind.
