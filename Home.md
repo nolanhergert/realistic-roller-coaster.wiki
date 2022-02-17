@@ -7,6 +7,9 @@
   * 2g motor
   * supercap? Need 8v w/ 100ma per coil, although might be able to get a lower voltage driver.
 
+### Swivel
+Need a swivel somewhere, since a wide 4-wheel car can't keep up with sharp turns (one wheel is off). Can do a basic magnet on either side + metallic bearing in the middle. Or 3d print something with really wide tolerances.
+
 ### Realistic model
 3D model of cars somewhere...Would like several of them connected eventually.
 
