@@ -45,7 +45,7 @@ Super capacitor? Wonder how long it would last with a stepper motor. Don't reall
 Wifi is going to suck 100mA. CPU is only 3-20ma.
 
 #### Boost converter
-TD8228 or ME2188 (on JLCPCB), but just try switching regulator from USB power banks things first. See how long it lasts! Reduce voltage too to 3.3 using resistor, I think. 
+TD8228 or ME2188 (on JLCPCB), maybe MT3608L but just try switching regulator from USB power banks things first. See how long it lasts! Reduce voltage too to 3.3 using resistor, I think. 
 
 _I'm intrigued enough to go further with these devices.  But just as I was searching for the datasheet link for the ME2108, my eye was caught by the ME2188 and this seems to be able to drop the schottky diode and switch at a higher frequency (smaller inductor), for a small tradeoff in max current. I now want to try this! Here's the mainly chinese datasheet for those playing along at home!_. From https://hackaday.io/project/164674-coin-cell-challenge/log/164162-joules-to-photons-finally
 
