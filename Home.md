@@ -7,6 +7,9 @@
   * 2g motor
   * supercap? Need 8v w/ 100ma per coil, although might be able to get a lower voltage driver.
 
+### CPU
+ESP32 C3 is awesome and cheap! https://www.espressif.com/sites/default/files/documentation/esp32-c3_technical_reference_manual_en.pdf#ledpwm
+
 ### Swivel / ball joint
 Need a swivel / ball joint somewhere, since a wide 4-wheel car can't keep up with sharp turns (one wheel is off). Can do a basic magnet on either side + metallic bearing in the middle. Or 3d print something with really wide tolerances.
 
@@ -33,6 +36,8 @@ Want tightenable ball and socket so it's orientable, strong, and lasts a while h
 There are some good ESP32 projects, and the latency is great! (<100ms). I've tested with an action cam, and it's more like 200ms.
 
 https://www.reddit.com/r/esp32/comments/mz6bnx/esp32_camera_fpv/. References this apparently good talk: https://media.ccc.de/v/36c3-10630-wifibroadcast. Project (https://befinitiv.wordpress.com/wifibroadcast-analog-like-transmission-of-live-video-data/); https://github.com/jeanlemotan/esp32-cam-fpv
+
+
 
 ### Power
 Super capacitor? Wonder how long it would last with a stepper motor. Don't really want to be swapping coin cell batteries...
