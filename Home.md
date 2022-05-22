@@ -52,6 +52,7 @@ Wifi is going to suck 100mA. CPU is only 3-20ma.
 
 CDA 2.7V super capacitor list: http://www.cda-cap.com/userfiles/20217303946520.pdf. Yours is 505R-TW, max current of 4.3A
 CDA 3V supercapacitor list: http://www.cda-cap.com/userfiles/2018430232332853.pdf
+  * Charging app note. (use constant current charging for max speed, 2 seconds vs. probably 10 seconds). https://www.we-online.com/catalog/media/o157040v410%20AppNote_SN009_EN.pdf
 
 #### Boost converter
 TD8228 or ME2188 (on JLCPCB), maybe MT3608L but just try switching regulator from USB power banks things first. See how long it lasts! Reduce voltage too to 3.3 using resistor, I think. 
@@ -65,6 +66,7 @@ I am liking a cheap stepper motor, potentially removing gears and microstepping 
   * https://luni64.github.io/TeensyStep/, how to do it on an arduino: https://forum.arduino.cc/t/help-microstepping/87623
   * Or use the 5V motor driver that you bought. TMC2208 is 4.5V minimum and way less noise than A4988 supposedly, great!
   * Drive two stepper motors from a single driver? https://www.instructables.com/Driving-Multiple-Stepper-Motors-From-a-Single-Driv/
+  * Gecko drivers explaining higher motor drive voltage increases torque at higher speeds (requires more power though). https://www.geckodrive.com/support/step-motor-basics.html. I think I'm going to need higher voltage...
 
 Not sure how powerful the cheap and small ones will be. Just gotta try it out.
 
