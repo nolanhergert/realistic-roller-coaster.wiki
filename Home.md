@@ -50,6 +50,7 @@ Super capacitor? Wonder how long it would last with a stepper motor. Don't reall
 
 Wifi is going to suck 100mA. CPU is only 3-20ma.
 
+CDA 2.7V super capacitor list: http://www.cda-cap.com/userfiles/20217303946520.pdf. Yours is 505R-TW, max current of 4.3A
 CDA 3V supercapacitor list: http://www.cda-cap.com/userfiles/2018430232332853.pdf
 
 #### Boost converter
