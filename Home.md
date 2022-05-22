@@ -2,6 +2,11 @@
 
 [![3D Printed Powered Roller Coaster](https://img.youtube.com/vi/jkkf6wcAqkc/0.jpg)](https://youtu.be/jkkf6wcAqkc?t=387)
 
+  * Play with visualizing g-forces while held onto a track (not free floating like a plane)
+  * Discover interesting roller coaster formations
+  * 
+
+
 ### Weights
   * 9g ESP32-CAM
   * 2g motor
