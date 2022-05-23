@@ -58,6 +58,7 @@ Wifi is going to suck 100mA. CPU is only 3-20ma.
 CDA 2.7V super capacitor list: http://www.cda-cap.com/userfiles/20217303946520.pdf. Yours is 505R-TW, max current of 4.3A
 CDA 3V supercapacitor list: http://www.cda-cap.com/userfiles/2018430232332853.pdf
   * Charging app note. (use constant current charging for max speed, 2 seconds vs. probably 10 seconds). https://www.we-online.com/catalog/media/o157040v410%20AppNote_SN009_EN.pdf
+CDA 3.8V lithium ion hybrid supercapacitor (10X density, same discharge rate, but .1X charging rate!?). http://en.cda-cap.com/userfiles/2020102801738880.pdf
 
 #### Boost converter
 TD8228 or ME2188 (on JLCPCB), maybe MT3608L but just try switching regulator from USB power banks things first. See how long it lasts! Reduce voltage too to 3.3 using resistor, I think. 
