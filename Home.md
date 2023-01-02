@@ -80,6 +80,7 @@ Need braking, so it rules most direct drive dc motors out unless they are geared
 
 #### Anki Drive
 https://www.microcontrollertips.com/teardown-inside-anki-overdrive-racecar-set/
+  * They are opting for **brushed** dc motors (cheaper I think) and hall effect gear sensors. Interesting.
 
 ### Tires
 Need traction, and have it last in the face of long term dust. The regular tires are not sufficient. Try rubber cement, or something like draw grip but less thick and no holes.
