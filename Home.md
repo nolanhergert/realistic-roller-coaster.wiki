@@ -39,6 +39,9 @@ Want tightenable ball and socket so it's orientable, strong, and lasts a while h
   * Want to modify so it works for PVC pipe. Final parts with 3/4" PVC pipe is way too thick with enough strength. Even with 1/2" (inner dimension) pipe. Final version should use thinner pipe, like TAP plastics clear acrylic or polycarbonate. Needs to be strong though, and not that flexible. Or, attach them to end of rulers, but need to add more stuff for 3d print (no threading allowed).
 
 ### Camera streaming
+Can't do it on-board, as the power draw (100mA+ for wifi + camera + processing) is just too much for now! Maybe do a small add-on thing with lithium ion battery or something.
+
+
 There are some good ESP32 projects, and the latency is great! (<100ms). I've tested with an action cam, and it's more like 200ms.
 
 https://www.reddit.com/r/esp32/comments/mz6bnx/esp32_camera_fpv/. References this apparently good talk: https://media.ccc.de/v/36c3-10630-wifibroadcast. Project (https://befinitiv.wordpress.com/wifibroadcast-analog-like-transmission-of-live-video-data/); https://github.com/jeanlemotan/esp32-cam-fpv
@@ -60,6 +63,9 @@ CDA 3V supercapacitor list: http://www.cda-cap.com/userfiles/2018430232332853.pd
   * Charging app note. (use constant current charging for max speed, 2 seconds vs. probably 10 seconds). https://www.we-online.com/catalog/media/o157040v410%20AppNote_SN009_EN.pdf
 CDA 3.8V lithium ion hybrid supercapacitor (10X density, same discharge rate, but .1X charging rate!?). http://en.cda-cap.com/userfiles/2020102801738880.pdf
 
+#### Charging
+Pogo pins can take 3A, supposedly. That should be good enough assuming the super caps are in series.
+
 #### Boost converter
 TD8228 or ME2188 (on JLCPCB), maybe MT3608L but just try switching regulator from USB power banks things first. See how long it lasts! Reduce voltage too to 3.3 using resistor, I think. 
 
@@ -76,7 +82,11 @@ I am liking a cheap stepper motor, potentially removing gears and microstepping 
 
 Not sure how powerful the cheap and small ones will be. Just gotta try it out.
 
-Need braking, so it rules most direct drive dc motors out unless they are geared and have position feedback.
+Need braking at low/zero speed, so it rules most direct drive dc motors out unless they are geared and have position feedback.
+
+Do I need gears to increase holding torque? Want it cheap and easy to buy
+  * Worm gear is one option
+  * Increase torque with big gear.
 
 #### Anki Drive
 https://www.microcontrollertips.com/teardown-inside-anki-overdrive-racecar-set/
