@@ -83,7 +83,11 @@ https://www.microcontrollertips.com/teardown-inside-anki-overdrive-racecar-set/
   * They are opting for **brushed** dc motors (cheaper I think) and hall effect gear sensors. Interesting.
 
 ### Tires
-Need traction, and have it last in the face of long term dust. The regular tires are not sufficient. Try rubber cement, or something like draw grip but less thick and no holes.
+Need traction, and have it last in the face of long term dust. The regular plastic tires are not sufficient.
+
+Aquarium tubing (glossy) worked well. Heat it up so it's flexible, then work over the tire. There is glossy heat shrink too, so that might be easier.
+
+Try rubber cement, or something like draw grip but less thick and no holes.
   * Increase traction using magnets, especially when upside down.
-  * Heat shrink on tires?
-  * Tacky grip tape (like for tennis rackets) on track? Might lose tackiness over time though, get dusty. Would need black version.
+  * Heat shrink on tires? *Might work, but could use improvement*
+  * ~~Tacky grip tape (like for tennis rackets) on track?~~ Might lose tackiness over time though, get dusty. Would need black version.
