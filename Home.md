@@ -16,6 +16,8 @@
 ESP32 C3 is awesome and cheap! https://www.espressif.com/sites/default/files/documentation/esp32-c3_technical_reference_manual_en.pdf#ledpwm. Limited on pins, but I think I can work around it. 
   * https://docs.espressif.com/projects/esp-idf/en/latest/esp32c3/api-reference/peripherals/ledc.html?highlight=pwm
 
+Overall use FastAccelStepper library as it handles PWM libraries well out of the box: https://github.com/gin66/FastAccelStepper
+
 ### Swivel / ball joint
 Need a swivel / ball joint somewhere, since a wide 4-wheel car can't keep up with sharp turns (one wheel is off). Can do a basic magnet on either side + metallic bearing in the middle. Or 3d print something with really wide tolerances.
 
