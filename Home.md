@@ -6,7 +6,11 @@
   * Discover interesting roller coaster formations
   * 
 
+### MVP
 
+#### Unsure
+  * Remote control / "slot car" style
+  * A way to indicate a particular section of track should accelerate or slow.
 ### Weights
   * 9g ESP32-CAM
   * 2g motor
