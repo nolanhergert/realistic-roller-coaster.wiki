@@ -79,6 +79,13 @@ Pogo pins can take 3A, supposedly. That should be good enough assuming the super
 
 Need to make sure voltages on supercaps are balanced. Easiest (I think) to ensure that no supercap exceeds 2.7v, which you can use a voltage reference for and some NPN/PNP. https://www.sensorsiot.org/simple-and-cheap-way-to-protect-your-super-caps-video-139/. EEVBlog video uses another one, but cheap basic part on JLCPCB is CJ431. $.03, fine, done. Make sure it works the same though!
 
+##### NFET and switcher solution
+From this video: https://youtu.be/trEnwNaEgJ0?t=185
+
+Voltage reference/comparator: https://jlcpcb.com/partdetail/HX_hengjiaxing-HX61CN2702MR/C296257 is a compatible part, whereas the datasheet could be XC61C: https://product.torexsemi.com/system/files/series/xc61c.pdf
+
+Not sure about NFET, the turn on voltage could be lower.
+
 #### Boost converter
 TD8228 or ME2188 (on JLCPCB), maybe MT3608L but just try switching regulator from USB power banks things first. See how long it lasts! Reduce voltage too to 3.3 using resistor, I think. 
 
