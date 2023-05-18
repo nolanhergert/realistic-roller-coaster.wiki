@@ -38,16 +38,20 @@ Use accelerometer, maybe gyroscope and use gravity at 1/16 or whatever. Also put
 All pins on ESP32 support i2c, great.
 
 ### Mounting track
-Off the shelf pipe? 
+Off the shelf pipe? Ideally cuttable with scissors (cardboard), but really just want cheap. 
   * Duplos and legos break too easily with strain at top. Knex works, but seems too flexible and too long to set up?
 Want tightenable ball and socket so it's orientable, strong, and lasts a while hopefully. 
   * https://www.thingiverse.com/thing:5161432, or original. https://www.thingiverse.com/thing:2069128
   * Want to modify so it works for PVC pipe. Final parts with 3/4" PVC pipe is way too thick with enough strength. Even with 1/2" (inner dimension) pipe. Final version should use thinner pipe, like TAP plastics clear acrylic or polycarbonate. Needs to be strong though, and not that flexible. Or, attach them to end of rulers, but need to add more stuff for 3d print (no threading allowed).
 
 #### Base
-Needs to be easily movable by human, yet difficult for weight pushing down to move it.
+Needs to be easily movable by human, yet difficult for weight pushing down or at off angles to move it.
+  * Magnet with grippy overmold / sticker (or kitchen magnet is similar) is probably best. Suction cups would work too.
+
+##### Can be tipped
   * Square patch of drawer liner? Works on clear floor, not sure about carpet.
   * Spiky carpet support things, but doesn't work on smooth floor.
+  * 
 
 ### Camera streaming
 Can't do it on-board, as the power draw (100mA+ for wifi + camera + processing) is just too much for now! Maybe do a small add-on thing with lithium ion battery or something.
