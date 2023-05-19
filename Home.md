@@ -16,6 +16,20 @@
   * 2g motor
   * supercap? Need 8v w/ 100ma per coil, although might be able to get a lower voltage driver.
 
+### Ideas
+  * Detect pick up through capacitive touch sensors on side of vehicle? Or just no motion for a few seconds
+SLIPpery
+  * Predone "tape" roll that you just peel off VHB and apply to hot wheels track
+  * xsn you make supports out of pens/pencils and join with clips? How much are they at dollar tree? Do I really need cuttable? Probably not, it's easy to adjust angle
+  * what is another killer app? 
+  * You can theoretically turn by providing different power to the motor on each side.
+  * How cheap are optical flow on bottom of mice?
+  * How to flash/communicate with CPU. Use a third/4th pogo pin? Can use multiple to gang up on power too
+
+Can't jump, but you can defy gravity. How to make even more cool slow mo effect?
+
+How to do a curved continuous sideways turn with hot wheels track? Who does that?!
+
 ### CPU
 ESP32 C3 is awesome and cheap! https://www.espressif.com/sites/default/files/documentation/esp32-c3_technical_reference_manual_en.pdf#ledpwm. Limited on pins, but I think I can work around it. 
   * https://docs.espressif.com/projects/esp-idf/en/latest/esp32c3/api-reference/peripherals/ledc.html?highlight=pwm
