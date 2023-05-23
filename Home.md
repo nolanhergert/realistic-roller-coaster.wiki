@@ -106,6 +106,8 @@ The point is the shunt resistor/nfet needs to be appropriately sized so that the
 
 Maybe can not blow out resistors by dynamically lowering the charging current. But requires measurement and communication and monitoring and timering and stuff. 
 
+Why can't nfet physically remove connection to capacitor? Cut off flow instead of shunt it? Need to open it again...how? :D
+
 Voltage reference/comparator: https://jlcpcb.com/partdetail/HX_hengjiaxing-HX61CN2702MR/C296257 is a compatible part, whereas the datasheet could be XC61C: https://product.torexsemi.com/system/files/series/xc61c.pdf
 
 
