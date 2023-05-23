@@ -102,11 +102,12 @@ Need to make sure voltages on supercaps are balanced. Easiest (I think) to ensur
 ##### NFET and switcher solution
 From this video: https://youtu.be/trEnwNaEgJ0?t=185. Explained well here too: https://youtu.be/trEnwNaEgJ0?t=1824
 
-The point is the shunt resistor/nfet needs to be appropriately sized so that it do nothing / discharge the voltage off of the capacitor so it's down to the trigger voltage.  can pull off the max current that you expect to go to the other caps.
+The point is the shunt resistor/nfet needs to be appropriately sized so that the capacitor can't continue to charge (pulls all the charging current away from capacitor).
+
+Maybe can not blow out resistors by dynamically lowering the charging current. But requires measurement and communication and monitoring and timering and stuff. 
 
 Voltage reference/comparator: https://jlcpcb.com/partdetail/HX_hengjiaxing-HX61CN2702MR/C296257 is a compatible part, whereas the datasheet could be XC61C: https://product.torexsemi.com/system/files/series/xc61c.pdf
 
-Not sure about NFET, the turn on voltage could be lower.
 
 #### Boost converter
 TD8228 or ME2188 (on JLCPCB), maybe MT3608L but just try switching regulator from USB power banks things first. See how long it lasts! Reduce voltage too to 3.3 using resistor, I think. 
