@@ -12,7 +12,6 @@
   * Remote control / "slot car" style
   * A way to indicate a particular section of track should accelerate or slow.
 ### Weights
-  * 9g ESP32-CAM
   * 2g motor
   * supercap? Need 8v w/ 100ma per coil, although might be able to get a lower voltage driver.
 
@@ -120,10 +119,12 @@ _I'm intrigued enough to go further with these devices.  But just as I was searc
 ### Motor
 I am liking a cheap stepper motor, potentially removing gears and microstepping it when needed, but still able to speed it up to fast speed (no gear reduction). Don't need a lot of torque, and would like it cheap so lots of people can implement it.
   * Micro stepper motor datasheet! Hard to find... http://www.micro-steppermotor.com/sale-11879303-8mm-micro-stepper-motor-2-phase-4-wire-mini-stepper-motor-with-copper-gear-for-camera-lenses-pm08.html. 3.3V max?! But can apparently overdrive them if you limit the current and check temps. Allows faster motion. Read the datasheet and maybe try tomorrow. They are bipolar motors, the more complicated (but stronger) kind.
+    * If top current is ~100mA, then at 40ohm and 3.3v you'll only get 80mA. Maybe that's ok? Might want slightly higher stepper voltage or more steppers.
   * https://luni64.github.io/TeensyStep/, how to do it on an arduino: https://forum.arduino.cc/t/help-microstepping/87623
   * Or use the 5V motor driver that you bought. TMC2208 is 4.5V minimum and way less noise than A4988 supposedly, great!
   * Drive two stepper motors from a single driver? https://www.instructables.com/Driving-Multiple-Stepper-Motors-From-a-Single-Driv/
   * Gecko drivers explaining higher motor drive voltage increases torque at higher speeds (requires more power though). https://www.geckodrive.com/support/step-motor-basics.html. I think I'm going to need higher voltage...
+  * If top current of stepper is 
 
 Not sure how powerful the cheap and small ones will be. Just gotta try it out.
 
