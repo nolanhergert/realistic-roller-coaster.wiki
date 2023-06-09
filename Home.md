@@ -11,7 +11,7 @@ Single rail hot wheels tracks is the cool new thing! Jersey Devil in Six Flags G
 
 
 ### MVP
-  * Speed up / slow down section by using 3d printed bump section that you place on the track sides, just above tires and accelerometer detects and interprets. If you really want to push it, something like QR code?
+  * Speed up / slow down section by using 3d printed bump section that you place on the track sides, just above tires and accelerometer detects and interprets. If you really want to push it, something like parameters? Variables: left/right side of track, intensity/smoothness, spacing. But needs to be distinguishable from noise or normal track motion.
 
 
 #### Unsure
