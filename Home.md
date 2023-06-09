@@ -13,6 +13,8 @@ Single rail hot wheels tracks is the cool new thing! Jersey Devil in Six Flags G
 ### MVP
   * Speed up / slow down section by using 3d printed bump section that you place on the track sides, just above tires and accelerometer detects and interprets. If you really want to push it, something like parameters? Variables: left/right side of track, intensity/smoothness, spacing. But needs to be distinguishable from noise or normal track motion.
 
+#### Nice to have
+  * Design for LEGO characters for riders? Attachments to riders such as hair or feathers or other features that show g forces motion even at scaled speed
 
 #### Unsure
   * Direct remote control? Might be fun for "racing cars", but draws some power too. Maybe for another revision.
@@ -24,7 +26,7 @@ Single rail hot wheels tracks is the cool new thing! Jersey Devil in Six Flags G
   * Detect pick up through capacitive touch sensors on side of vehicle? Or just no motion for a few seconds
 SLIPpery
   * Predone "tape" roll that you just peel off VHB and apply to hot wheels track
-  * xsn you make supports out of pens/pencils and join with clips? How much are they at dollar tree? Do I really need cuttable? Probably not, it's easy to adjust angle
+  * Support structure, made out of cheap and cuttable straws? you make supports out of pens/pencils and join with clips? How much are they at dollar tree? Do I really need cuttable? Probably not, it's easy to adjust angle
   * what is another killer app? 
   * You can theoretically turn by providing different power to the motor on each side.
   * How cheap are optical flow on bottom of mice?
