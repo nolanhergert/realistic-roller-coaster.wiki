@@ -2,9 +2,11 @@
 
 [![3D Printed Powered Roller Coaster](https://img.youtube.com/vi/jkkf6wcAqkc/0.jpg)](https://youtu.be/jkkf6wcAqkc?t=387)
 
-  * Play with visualizing g-forces while held onto a track (not free floating like a plane)
+  * Play with visualizing g-forces while held onto a track (not free floating like a plane). Maybe characters have hair / other things to show it?
   * Discover interesting roller coaster formations
-  * 
+
+Single rail hot wheels tracks is the cool new thing! Jersey Devil in Six Flags Great Adventure
+![image](https://github.com/nolanhergert/realistic-roller-coaster/assets/377502/ff1dc936-1026-4fb5-9eab-6ec2091c3468)
 
 ### MVP
 
