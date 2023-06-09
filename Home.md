@@ -99,6 +99,7 @@ CDA 2.7V super capacitor list: http://www.cda-cap.com/userfiles/20217303946520.p
 CDA 3V supercapacitor list: http://www.cda-cap.com/userfiles/2018430232332853.pdf
   * Charging app note. (use constant current charging for max speed, 2 seconds vs. probably 10 seconds). https://www.we-online.com/catalog/media/o157040v410%20AppNote_SN009_EN.pdf
 CDA 3.8V lithium ion hybrid supercapacitor (10X density, same discharge rate, but .1X charging rate!?). http://en.cda-cap.com/userfiles/2020102801738880.pdf
+  * Sorta cheap source in quantity: https://www.taydaelectronics.com/super-farad-capacitor-2-7v-8f-13-x-21mm.html
 
 #### Charging
 Pogo pins can take 3A, supposedly. That should be good enough assuming the super caps are in series.
