@@ -6,13 +6,16 @@
   * Discover interesting roller coaster formations
 
 Single rail hot wheels tracks is the cool new thing! Jersey Devil in Six Flags Great Adventure
-![image](https://github.com/nolanhergert/realistic-roller-coaster/assets/377502/ff1dc936-1026-4fb5-9eab-6ec2091c3468)
+![image](https://github.com/nolanhergert/realistic-roller-coaster/assets/377502/ff1dc936-1026-4fb5-9eab-6ec2091c3468), 
+![image](https://github.com/nolanhergert/realistic-roller-coaster/assets/377502/ed237e95-5af6-424b-8bb5-73285b092758)
+
 
 ### MVP
+  * Speed up / slow down section by using 3d printed bump section that you place on the track sides, just above tires and accelerometer detects and interprets. If you really want to push it, something like QR code?
+
 
 #### Unsure
-  * Remote control / "slot car" style
-  * A way to indicate a particular section of track should accelerate or slow.
+  * Direct remote control? Might be fun for "racing cars", but draws some power too. Maybe for another revision.
 ### Weights
   * 2g motor
   * supercap? Need 8v w/ 100ma per coil, although might be able to get a lower voltage driver.
