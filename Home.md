@@ -76,6 +76,9 @@ Needs to be easily movable by human, yet difficult for weight pushing down or at
 ##### Not as great
   * Dollar tree peg board might be good, but is thin-ish plastic and narrow hole and doesn't fit in itself (so takes up lots of space in box)
   * Thread board (https://www.kickstarter.com/projects/3dprinteracademy/thread-boards-3d-printable-peg-boards-with-a-twist). Don't want to have to twist to remove, right? 
+  * A type of "Tooth" adapter might work on normal pegboard, but needs some redoing. 
+![image](https://github.com/nolanhergert/realistic-roller-coaster/assets/377502/74dfc3b8-c78c-4be6-b278-0bd6a2aa5065)
+
 ##### Can be tipped
   * Square patch of drawer liner? Works on clear floor, not sure about carpet.
   * Spiky carpet support things, but doesn't work on smooth floor.
