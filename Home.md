@@ -68,9 +68,14 @@ Off the shelf pipe? Ideally cuttable with scissors (cardboard), but really just 
 
 
 #### Base
-Needs to be easily movable by human, yet difficult for weight pushing down or at off angles to move it.
+Needs to be easily movable by human, yet difficult for weight pushing down or at off angles to move it. Can be bumped and won't fall over or wear out over time. Easy to move/remove truss without getting underneath it. Packable into small size. Hooks together like Dollar Tree pegboard design. Ideally want something one can buy from dollar tree or equivalent.
+  
+  * CAD a design that is either thin (with wide flange on adapter) or tall
+    * Adapter for straw should be either tall or flange out wide (probably both) so it has less deflection.
   * Magnet with grippy overmold / sticker (or kitchen magnet is similar) is probably best. Suction cups would work too.
-
+##### Not as great
+  * Dollar tree peg board might be good, but is thin-ish plastic and narrow hole and doesn't fit in itself (so takes up lots of space in box)
+  * Thread board (https://www.kickstarter.com/projects/3dprinteracademy/thread-boards-3d-printable-peg-boards-with-a-twist). Don't want to have to twist to remove, right? 
 ##### Can be tipped
   * Square patch of drawer liner? Works on clear floor, not sure about carpet.
   * Spiky carpet support things, but doesn't work on smooth floor.
