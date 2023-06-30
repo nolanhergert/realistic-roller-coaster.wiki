@@ -14,7 +14,7 @@ Single rail hot wheels tracks is the cool new thing! Jersey Devil in Six Flags G
   * Speed up / slow down section by using 3d printed bump section that you place on the track sides, just above tires and accelerometer detects and interprets. If you really want to push it, something like parameters? Variables: left/right side of track, intensity/smoothness, spacing. But needs to be distinguishable from noise or normal tracsk motion.
 
 #### Nice to have
-  * Design for LEGO characters for riders? Attachments to riders such as hair or feathers or other features that show g forces motion even at scaled speed
+  * Design for LEGO characters for riders? Attachments to riders such as hair or feathers or other features that show g forces motion even at scaled speed like Line Rider. Maybe "hanging" like deja vu?
 
 #### Unsure
   * Direct remote control? Might be fun for "racing cars", but draws some power too. Maybe for another revision.
