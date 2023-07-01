@@ -91,6 +91,16 @@ There are some good ESP32 projects, and the latency is great! (<100ms). I've tes
 
 https://www.reddit.com/r/esp32/comments/mz6bnx/esp32_camera_fpv/. References this apparently good talk: https://media.ccc.de/v/36c3-10630-wifibroadcast. Project (https://befinitiv.wordpress.com/wifibroadcast-analog-like-transmission-of-live-video-data/); https://github.com/jeanlemotan/esp32-cam-fpv
 
+### Antenna
+Can use a monopole antenna since I have the required wavelength/4 of 3.125cm vertically for the seat!!
+  * However in ideal state it doesn't transmit vertically. :-(
+  * Still want matching network just in case though
+
+https://www.researchgate.net/publication/229726376_Compact_paper-clip-shaped_wire_antenna_for_24_and_52_GHz_WLAN_operation
+
+PCB antenna designs:
+https://github.com/sad-electronics/wch-kicad-lbr/tree/main/footprints/wch-antenna.pretty
+![image](https://github.com/nolanhergert/realistic-roller-coaster/assets/377502/9f130b4f-b889-4856-a7fb-531876665951)
 
 
 ### Power
@@ -109,12 +119,12 @@ CDA 3V supercapacitor list: http://www.cda-cap.com/userfiles/2018430232332853.pd
 CDA 3.8V lithium ion hybrid supercapacitor (10X density, same discharge rate, but .1X charging rate!?). http://en.cda-cap.com/userfiles/2020102801738880.pdf
   * Sorta cheap source in quantity: https://www.taydaelectronics.com/super-farad-capacitor-2-7v-8f-13-x-21mm.html
 
-#### Charging
+### Charging
 Pogo pins can take 3A, supposedly. That should be good enough assuming the super caps are in series.
 
 Need to make sure voltages on supercaps are balanced. Easiest (I think) to ensure that no supercap exceeds 2.7v, which you can use a voltage reference for and some NPN/PNP. https://www.sensorsiot.org/simple-and-cheap-way-to-protect-your-super-caps-video-139/. EEVBlog video uses another one, but cheap basic part on JLCPCB is CJ431. $.03, fine, done. Make sure it works the same though!
 
-##### NFET and switcher solution
+### NFET and switcher solution
 From this video: https://youtu.be/trEnwNaEgJ0?t=185. Explained well here too: https://youtu.be/trEnwNaEgJ0?t=1824
 
 The point is the shunt resistor/nfet needs to be appropriately sized so that the capacitor can't continue to charge (pulls all the charging current away from capacitor).
@@ -126,7 +136,7 @@ Why can't nfet physically remove connection to capacitor? Cut off flow instead o
 Voltage reference/comparator: https://jlcpcb.com/partdetail/HX_hengjiaxing-HX61CN2702MR/C296257 is a compatible part, whereas the datasheet could be XC61C: https://product.torexsemi.com/system/files/series/xc61c.pdf
 
 
-#### Boost converter
+### Boost converter
 TD8228 or ME2188 (on JLCPCB), maybe MT3608L but just try switching regulator from USB power banks things first. See how long it lasts! Reduce voltage too to 3.3 using resistor, I think. 
 
 _I'm intrigued enough to go further with these devices.  But just as I was searching for the datasheet link for the ME2108, my eye was caught by the ME2188 and this seems to be able to drop the schottky diode and switch at a higher frequency (smaller inductor), for a small tradeoff in max current. I now want to try this! Here's the mainly chinese datasheet for those playing along at home!_. From https://hackaday.io/project/164674-coin-cell-challenge/log/164162-joules-to-photons-finally
