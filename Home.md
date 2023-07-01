@@ -85,7 +85,7 @@ Needs to be easily movable by human, yet difficult for weight pushing down or at
   * 
 
 ### Camera streaming
-OV2640 is cheap $(2-3) and plentiful. OV5640 has support for shutter, which is useful for iPatch project. But thankfully they are pin-compatible and ESP32 cam supports both and more! https://github.com/espressif/esp32-camera#supported-sensor
+OV2640 is cheap $(2-3) and plentiful. OV5640 has i2c support for shutter (ov2640 uses dedicated FREX pin but isn't exposed, workaround: https://github.com/ArduCAM/Arduino/issues/108#issuecomment-267542587, more: https://www.esp32.com/viewtopic.php?t=11126), which is useful for iPatch project. But thankfully they are pin-compatible and ESP32 cam supports both and more! https://github.com/espressif/esp32-camera#supported-sensor
 
 There are some good ESP32 projects, and the latency is great! (<100ms). I've tested with an action cam, and it's more like 200ms.
 
