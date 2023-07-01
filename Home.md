@@ -6,7 +6,7 @@
   * Discover interesting roller coaster formations
 
 Single rail hot wheels tracks is the cool new thing! Jersey Devil in Six Flags Great Adventure
-![image](https://github.com/nolanhergert/realistic-roller-coaster/assets/377502/ff1dc936-1026-4fb5-9eab-6ec2091c3468), 
+[![image](https://github.com/nolanhergert/realistic-roller-coaster/assets/377502/ff1dc936-1026-4fb5-9eab-6ec2091c3468)](https://www.youtube.com/watch?v=Rw3v5TPovTA), 
 ![image](https://github.com/nolanhergert/realistic-roller-coaster/assets/377502/ed237e95-5af6-424b-8bb5-73285b092758)
 
 
