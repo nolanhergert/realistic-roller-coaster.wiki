@@ -85,8 +85,7 @@ Needs to be easily movable by human, yet difficult for weight pushing down or at
   * 
 
 ### Camera streaming
-Can't do it on-board, as the power draw (100mA+ for wifi + camera + processing) is just too much for now! Maybe do a small add-on thing with lithium ion battery or something.
-
+OV2640 is cheap $(2-3) and plentiful. OV5640 has support for shutter, which is useful for iPatch project. But thankfully they are pin-compatible and ESP32 cam supports both and more! https://github.com/espressif/esp32-camera#supported-sensor
 
 There are some good ESP32 projects, and the latency is great! (<100ms). I've tested with an action cam, and it's more like 200ms.
 
