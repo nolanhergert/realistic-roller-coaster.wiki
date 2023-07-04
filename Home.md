@@ -91,6 +91,8 @@ There are some good ESP32 projects, and the latency is great! (<100ms). I've tes
 
 https://www.reddit.com/r/esp32/comments/mz6bnx/esp32_camera_fpv/. References this apparently good talk: https://media.ccc.de/v/36c3-10630-wifibroadcast. Project (https://befinitiv.wordpress.com/wifibroadcast-analog-like-transmission-of-live-video-data/); https://github.com/jeanlemotan/esp32-cam-fpv
 
+Can probably get away with SQ11, no wifi. And if want remote, plug into laptop and use as remote camera to look inside.
+
 ### Antenna
 Can use a monopole antenna since I have the required wavelength/4 of 3.125cm vertically for the seat!!
   * However in ideal state it doesn't transmit vertically. :-(
