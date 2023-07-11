@@ -106,19 +106,15 @@ https://github.com/sad-electronics/wch-kicad-lbr/tree/main/footprints/wch-antenn
 
 
 ### Power
-Super capacitor? Wonder how long it would last with a stepper motor. Don't really want to be swapping coin cell batteries...
-  * Ah = Farads * DeltaVolts / 3600. From: https://ivoras-electronics.tumblr.com/post/145113251107/converting-farads-to-mah
-  * So 5F * 1.5V / 3600 * 1000 = 2mAh. But I don't need one hour! I need seconds. Jury-rigging, 500mA for 15 seconds. Not so bad!
-  * Need to boost the available voltage. Maybe need low voltage stepper motor driver too? Or DIY, not sure yet. 
-    * Polulu's list, but really want something from JLCPCB. https://www.pololu.com/category/120/stepper-motor-drivers
-    * 2X DRV8832 (or DRV8833, but can't get on JLCPCB)? Don't need crazy stepping when low down, just 1/2 or maybe 1/4 stepping that's it. Need your own sense resistors or a potentiometer though!
+https://docs.google.com/spreadsheets/d/19r14_vL9nFiVYM3p7StDWISgVfOAb2pPXsbqhz31ikA/edit?usp=sharing
 
-Wifi is going to suck 100mA. CPU is only 3-20ma.
-
-CDA 2.7V super capacitor list: http://www.cda-cap.com/userfiles/20217303946520.pdf. Yours is 505R-TW, max current of 4.3A
-CDA 3V supercapacitor list: http://www.cda-cap.com/userfiles/2018430232332853.pdf
+https://docs.google.com/spreadsheets/d/19r14_vL9nFiVYM3p7StDWISgVfOAb2pPXsbqhz31ikA/edit#gid=0
+  * CDA 2.7V super capacitor list: http://www.cda-cap.com/userfiles/20217303946520.pdf. Yours is 505R-TW, max current of 4.3A
+  * CDA 3V supercapacitor list: http://www.cda-cap.com/userfiles/2018430232332853.pdf
+  * CDA 3.8V lithium ion supercapacitor: http://en.cda-cap.com/userfiles/2020102801738880.pdf
+  * CDA 4.0V lithium ion battery: http://www.cda-cap.com/userfiles/202173014018493.pdf
   * Charging app note. (use constant current charging for max speed, 2 seconds vs. probably 10 seconds). https://www.we-online.com/catalog/media/o157040v410%20AppNote_SN009_EN.pdf
-CDA 3.8V lithium ion hybrid supercapacitor (10X density, same discharge rate, but .1X charging rate!?). http://en.cda-cap.com/userfiles/2020102801738880.pdf
+CDA 3.8V lithium ion hybrid supercapacitor (10X density, same discharge rate, but .1X charging rate!?). 
   * Sorta cheap source in quantity: https://www.taydaelectronics.com/super-farad-capacitor-2-7v-8f-13-x-21mm.html
 
 ### Charging
