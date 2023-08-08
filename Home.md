@@ -73,6 +73,7 @@ Are triangles really the strongest shape? Great video...
 [![image](https://github.com/nolanhergert/realistic-roller-coaster/assets/377502/759aaf3d-8960-42b2-a5ce-6b81536c5364)](https://www.youtube.com/watch?v=Ofol8YG_uz8)
   * The joints needed for a triangle are just pin / revolute joints!
     * However if you allow swivel in 3D, then you need a pyramid. I don't think anyone wants that. Can make pseudo swivel by allowing magnetic coupling on straw and that holds fast at whatever angle you place....hopefully.
+    * My internal jury is still out here...
 
 #### Base
 Needs to be easily movable by human, yet difficult for weight pushing down or at off angles to move it. Can be bumped and won't fall over or wear out over time. Easy to move/remove truss without getting underneath it. Packable into small size. Hooks together like Dollar Tree pegboard design. Ideally want something one can buy from dollar tree or equivalent.
