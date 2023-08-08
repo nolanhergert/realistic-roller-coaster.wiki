@@ -71,7 +71,7 @@ Off the shelf pipe? Ideally cuttable with scissors (cardboard), but really just 
 #### Joints
 Are triangles really the strongest shape? Great video...
 [![image](https://github.com/nolanhergert/realistic-roller-coaster/assets/377502/759aaf3d-8960-42b2-a5ce-6b81536c5364)](https://www.youtube.com/watch?v=Ofol8YG_uz8)
-  * The joints needed for a triangle are just pin joints!
+  * The joints needed for a triangle are just pin / revolute joints!
     * However if you allow swivel in 3D, then you need a pyramid. I don't think anyone wants that. Can make pseudo swivel by allowing magnetic coupling on straw and that holds fast at whatever angle you place....hopefully.
 
 #### Base
