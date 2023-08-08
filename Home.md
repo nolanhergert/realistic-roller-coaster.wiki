@@ -4,6 +4,7 @@
   * Visualize / feel / hear the sound of / play a "real" roller coaster in real life. [Hands Feel Things!](http://worrydream.com/ABriefRantOnTheFutureOfInteractionDesign/)
   * Play with visualizing g-forces while held onto a track (not free floating like a plane). Maybe characters have hair / other things to show it?
   * Discover interesting roller coaster formations
+  * Triangles are the strongest shape! https://youtu.be/Ofol8YG_uz8
 
 Single rail hot wheels tracks is the cool new thing! Jersey Devil in Six Flags Great Adventure
 [![image](https://github.com/nolanhergert/realistic-roller-coaster/assets/377502/ff1dc936-1026-4fb5-9eab-6ec2091c3468)](https://www.youtube.com/watch?v=Rw3v5TPovTA), 
