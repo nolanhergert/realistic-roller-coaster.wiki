@@ -60,6 +60,7 @@ Use accelerometer, maybe gyroscope and use gravity at 1/16 or whatever. Also put
 All pins on ESP32 support i2c, great.
 
 ### Mounting track
+
 Off the shelf pipe? Ideally cuttable with scissors (cardboard), but really just want cheap. Want tightenable ball and socket so it's orientable, strong, and lasts a while hopefully. 
   * Would PEX pipe work, or is it too bendy? It's cheaper than PVC I think.
   * What about straws, specifically unbendable or boba straws? ~~It's just not that permanent.~~ It would be if you found a solid mounting mechanism.
@@ -67,6 +68,11 @@ Off the shelf pipe? Ideally cuttable with scissors (cardboard), but really just 
   * Want to modify so it works for PVC pipe. Final parts with 3/4" PVC pipe is way too thick with enough strength. Even with 1/2" (inner dimension) pipe. Final version should use thinner pipe, like TAP plastics clear acrylic or polycarbonate. Needs to be strong though, and not that flexible. Or, attach them to end of rulers, but need to add more stuff for 3d print (no threading allowed).
   * Duplos and legos break too easily with strain at top. Knex works, but seems too flexible and too long to set up?
 
+#### Joints
+Are triangles really the strongest shape? Great video...
+[![image](https://github.com/nolanhergert/realistic-roller-coaster/assets/377502/759aaf3d-8960-42b2-a5ce-6b81536c5364)](https://www.youtube.com/watch?v=Ofol8YG_uz8)
+  * The joints needed for a triangle are just pin joints!
+    * However if you allow swivel in 3D, then you need a pyramid. I don't think anyone wants that. Can make pseudo swivel by allowing magnetic coupling on straw and that holds fast at whatever angle you place....hopefully.
 
 #### Base
 Needs to be easily movable by human, yet difficult for weight pushing down or at off angles to move it. Can be bumped and won't fall over or wear out over time. Easy to move/remove truss without getting underneath it. Packable into small size. Hooks together like Dollar Tree pegboard design. Ideally want something one can buy from dollar tree or equivalent.
