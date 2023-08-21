@@ -10,6 +10,8 @@ Single rail hot wheels tracks is the cool new thing! Jersey Devil in Six Flags G
 [![image](https://github.com/nolanhergert/realistic-roller-coaster/assets/377502/ff1dc936-1026-4fb5-9eab-6ec2091c3468)](https://www.youtube.com/watch?v=Rw3v5TPovTA), 
 ![image](https://github.com/nolanhergert/realistic-roller-coaster/assets/377502/ed237e95-5af6-424b-8bb5-73285b092758)
 
+### Sorta competitors?
+https://microcoaster.com/
 
 ### MVP
   * Speed up / slow down section by using 3d printed bump section that you place on the track sides, just above tires and accelerometer detects and interprets. If you really want to push it, something like parameters? Variables: left/right side of track, intensity/smoothness, spacing. But needs to be distinguishable from noise or normal tracsk motion.
