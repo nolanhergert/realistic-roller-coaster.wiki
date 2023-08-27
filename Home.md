@@ -18,6 +18,7 @@ https://microcoaster.com/
 
 #### Nice to have
   * Design for LEGO characters for riders? Attachments to riders such as hair or feathers or other features that show g forces motion even at scaled speed like Line Rider. Maybe "hanging" like deja vu?
+    * Hard to do as real gravity isn't scaled :-/ Feathers *might* work though.
 
 #### Unsure
   * Direct remote control? Might be fun for "racing cars", but draws some power too. Maybe for another revision.
@@ -76,6 +77,7 @@ Are triangles really the strongest shape? Great video...
   * The joints needed for a triangle are just pin / revolute joints!
     * However if you allow swivel in 3D, then you need a pyramid. I don't think anyone wants that. Can make pseudo swivel by allowing magnetic coupling on straw and that holds fast at whatever angle you place....hopefully.
     * My internal jury is still out here...
+  * Too many degrees of freedom with ball and socket. Going with pin joint for arm and pivot joint for base. Want them to be sorta hard to move though so it's easier to place. Have a tightening system (nut?) **printed in place as the pin**?? Might not help that much in the long run, we'll see. 
 
 #### Base
 Needs to be easily movable by human, yet difficult for weight pushing down or at off angles to move it. Can be bumped and won't fall over or wear out over time. Easy to move/remove truss without getting underneath it. Packable into small size. Hooks together like Dollar Tree pegboard design. Ideally want something one can buy from dollar tree or equivalent.
