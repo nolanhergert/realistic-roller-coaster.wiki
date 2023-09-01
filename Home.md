@@ -80,7 +80,7 @@ Are triangles really the strongest shape? Great video...
   * Too many degrees of freedom with ball and socket. Going with pin joint for arm and pivot joint for base. Want them to be sorta hard to move though so it's easier to place. Have a tightening system (nut?) **printed in place as the pin**?? Might not help that much in the long run, we'll see.
     * Other option is to have the user add nail polish or superglue to increase friction, like scale model figurines do. LEGO works pretty well though.
     * Pretty sure pin joint for arm and pivot for base is the same in the end as ball joint. But maybe not, worth a shot?
-    * Also could investigate a fixed angle, but then you need to trim the straws a lot more often and have wasted straws. Allow people to determine optimal angles more naturally. Might be best with a fixed angle in the end though.
+    * Also could investigate a fixed angle, but then you need to trim the straws a lot more often and have wasted straws. Allow people to determine optimal angles more naturally. Needs to go down more than the 30 degrees that it is currently. Might be best with a fixed angle in the end though.
 
 #### Base
 Needs to be easily movable by human, yet difficult for weight pushing down or at off angles to move it. Can be bumped and won't fall over or wear out over time. Easy to move/remove truss without getting underneath it. Packable into small size. Hooks together like Dollar Tree pegboard design. Ideally want something one can buy from dollar tree or equivalent.
