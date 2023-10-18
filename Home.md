@@ -20,6 +20,15 @@ https://microcoaster.com/
   * Design for LEGO characters for riders? Attachments to riders such as hair or feathers or other features that show g forces motion even at scaled speed like Line Rider. Maybe "hanging" like deja vu?
     * Hard to do as real gravity isn't scaled :-/ Feathers *might* work though.
 
+##### Software Things
+  * Turn off power after motion with no bumps or changes for ... 10 seconds? Can tweak, don't need physical switch I think. Pushbutton turns it back on
+  * Can make music by compressing normal STEP toggles to arbitrary frequencies (maybe two freqs at once?) and changing M0/M1 to slow down frequency if needed.
+  * Control stepper motor current from microcontroller in order to conserve power. Should scale to gravity direction, but might need to detect skips or something and adjust.
+  
+##### Track bump scripts functions
+  * Save to memory slot, restore from memory
+  * Go set speed until top of hill, then halt for a little? Various things to program
+
 #### Unsure
   * Direct remote control? Might be fun for "racing cars", but draws some power too. Maybe for another revision.
 ### Weights
