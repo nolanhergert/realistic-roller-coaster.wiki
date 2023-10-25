@@ -1,4 +1,6 @@
 ## Toys R Us Roller Coaster Track
+https://www.alibaba.com/product-detail/2022-Inertial-Anti-Gravity-Magnetic-Rail_1600449581996.html?spm=a27aq.27095423.6993085110.2.61f331c8wX29eq
+
 Lots of failure modes:
   * Junctions have 1/4 gap of metal strip on other side of junction, car will fall off if upside down or near it. Looks like they are heat sealing it there to close off the segment in manufacturing! 
   * Magnet is wide and metal strip is wide and tires are grippy and powerful. Details if you aren't careful placing it
