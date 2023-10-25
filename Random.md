@@ -7,8 +7,6 @@ Lots of failure modes:
   * No jumps nor awesome upward jumps like hot wheels track I saw today. That was siiick. Would be cool to emulate, but probably won't get it *that* high.
   * Vertical segments don't hold into base well
   * Not Lego or hot wheels track compatible
-
-
   * internal metal strip holds position rigidly, not sure if plus or minus yet. Almost thickness of paperclip
 
 
