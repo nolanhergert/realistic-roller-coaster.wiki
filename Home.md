@@ -17,6 +17,9 @@ https://microcoaster.com/
 
 ##### Software Things
   * Turn off power after motion with no bumps or changes for ... 10 seconds? Can tweak, don't need physical switch I think. Pushbutton turns it back on
+  
+![auto_power_off](https://github.com/nolanhergert/realistic-roller-coaster/assets/377502/dfabb4e6-b5d3-48bc-ad73-9b2bec52e546)
+    * Need to have diodes to protect GPIO from pushbutton voltage while cpu is in power off state. It can handle external interrupts when ready for it, but not when power off. 
   * Can make music by compressing normal STEP toggles to arbitrary frequencies (maybe two freqs at once?) and changing M0/M1 to slow down frequency if needed.
   * Control stepper motor current from microcontroller in order to conserve power. Should scale to gravity direction, but might need to detect skips or something and adjust.
   
