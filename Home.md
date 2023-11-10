@@ -176,6 +176,14 @@ Need braking at low/zero speed, so it rules most direct drive dc motors out unle
 Do I need gears to increase holding torque? Want it cheap and easy to buy
   * Worm gear is one option
   * Increase torque with big gear.
+#### Stepper Driver
+  * A4988 is cheap but not spread spectrum
+  * DRV8834 doesn't go to voltages above 10V. Might be ok (3X LIC), but can go higher too.
+  * TMC2208 is classic great driver, $2. Lots of data and control over UART (can skip DIR/STEP for example and just provide velocity updates). Saves some wires. 
+  * DRV8428 is a TI option too. $1.25
+  * Both of the above need tuning to get really silent.
+
+Nice to have would be the ability to start the car by dragging
 
 #### Anki Drive
 https://www.microcontrollertips.com/teardown-inside-anki-overdrive-racecar-set/
