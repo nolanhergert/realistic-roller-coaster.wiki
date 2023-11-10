@@ -164,7 +164,6 @@ I am liking a cheap stepper motor, potentially removing gears and microstepping 
   * Micro stepper motor datasheet! Hard to find... http://www.micro-steppermotor.com/sale-11879303-8mm-micro-stepper-motor-2-phase-4-wire-mini-stepper-motor-with-copper-gear-for-camera-lenses-pm08.html. 3.3V max?! But can apparently overdrive them if you limit the current and check temps. Allows faster motion. Read the datasheet and maybe try tomorrow. They are bipolar motors, the more complicated (but stronger) kind.
     * If top current is ~100mA, then at 40ohm and 3.3v you'll only get 80mA. Maybe that's ok? Might want slightly higher stepper voltage or more steppers.
   * https://luni64.github.io/TeensyStep/, how to do it on an arduino: https://forum.arduino.cc/t/help-microstepping/87623
-  * Or use the 5V motor driver that you bought. TMC2208 is 4.5V minimum and way less noise than A4988 supposedly, great!
   * Drive two stepper motors from a single driver? https://www.instructables.com/Driving-Multiple-Stepper-Motors-From-a-Single-Driv/
   * Gecko drivers explaining higher motor drive voltage increases torque at higher speeds (requires more power though). https://www.geckodrive.com/support/step-motor-basics.html. I think I'm going to need higher voltage...
   * If top current of stepper is 
@@ -183,7 +182,7 @@ Do I need gears to increase holding torque? Want it cheap and easy to buy
   * DRV8428 is a TI option too. $1.25
   * Both of the above need tuning to get really silent.
 
-Nice to have would be the ability to start the car by dragging
+Might be nice to have would be the ability to start the car by dragging it and detecting speed using back-emf pulses. Might need to do it on the microcontroller, since it's not a typical thing for a stepper driver to measure and report back on.
 
 #### Anki Drive
 https://www.microcontrollertips.com/teardown-inside-anki-overdrive-racecar-set/
