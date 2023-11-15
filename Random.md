@@ -1,3 +1,8 @@
+## Ashwin
+Had a nice conversation with him about his model train track in India. His phone and email is in your email.
+
+Model train folks are mostly concerned with exact replicas. Not so much with making new ideas or playing around with things. However the scale art is very impressive.
+
 ## Toys R Us Roller Coaster Track
 https://www.alibaba.com/product-detail/2022-Inertial-Anti-Gravity-Magnetic-Rail_1600449581996.html?spm=a27aq.27095423.6993085110.2.61f331c8wX29eq
 
