@@ -81,6 +81,7 @@ Off the shelf pipe? Ideally cuttable with scissors (cardboard), but really just 
   * https://www.thingiverse.com/thing:5161432, or original. https://www.thingiverse.com/thing:2069128
   * Want to modify so it works for PVC pipe. Final parts with 3/4" PVC pipe is way too thick with enough strength. Even with 1/2" (inner dimension) pipe. Final version should use thinner pipe, like TAP plastics clear acrylic or polycarbonate. Needs to be strong though, and not that flexible. Or, attach them to end of rulers, but need to add more stuff for 3d print (no threading allowed).
   * Duplos and legos break too easily with strain at top. Knex works, but seems too flexible and too long to set up?
+    * Don't use knockoff k'nex. Not good quality control, joints are too loose: https://www.youtube.com/watch?v=UFrYi2MzXWA
 
 #### Joints
 Are triangles really the strongest shape? Great video...
