@@ -112,13 +112,15 @@ Needs to be easily movable by human, yet difficult for weight pushing down or at
   * 
 
 ### Camera streaming
+Probably want to have people order their own module since doing wifi is annoying and takes up too much space. https://shop.runcam.com/runcam-5-orange/ is pretty sweet, uses QR code and camera to set exposure. No wifi, but tested for FCC. Nice.
+  * SQ11 is a cheaper option. $5 or something and 18g. 
+
 OV2640 is cheap $(2-3) and plentiful. OV5640 has i2c support for shutter (ov2640 uses dedicated FREX pin but isn't exposed, workaround: https://github.com/ArduCAM/Arduino/issues/108#issuecomment-267542587, more: https://www.esp32.com/viewtopic.php?t=11126), which is useful for iPatch project. But thankfully they are pin-compatible and ESP32 cam supports both and more! https://github.com/espressif/esp32-camera#supported-sensor
 
 There are some good ESP32 projects, and the latency is great! (<100ms). I've tested with an action cam, and it's more like 200ms.
 
 https://www.reddit.com/r/esp32/comments/mz6bnx/esp32_camera_fpv/. References this apparently good talk: https://media.ccc.de/v/36c3-10630-wifibroadcast. Project (https://befinitiv.wordpress.com/wifibroadcast-analog-like-transmission-of-live-video-data/); https://github.com/jeanlemotan/esp32-cam-fpv
 
-Can probably get away with SQ11, no wifi. And if want remote, plug into laptop and use as remote camera to look inside.
 
 ### Antenna
 Can use a monopole antenna since I have the required wavelength/4 of 3.125cm vertically for the seat!!
