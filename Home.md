@@ -11,7 +11,8 @@ Make a jump rotation vertical and land upside down vertically using magnets, wou
 Allows even more creativity and theming
 [![image](https://github.com/nolanhergert/realistic-roller-coaster/assets/377502/9405c1b7-ff63-42ec-81fa-786ca604c670)](https://youtu.be/E67f-D_mg_g?si=EIuhFinHiLT9mDWy&t=485)
 
-Trying to decide between knex and these straw and connector things. Both are going to be cheap, prefer knex though as its easier to place things at points. Need them longer! 
+Trying to decide between knex and these straw and connector things. Both are going to be cheap, prefer knex though as its easier to place things at points. Need them longer!
+  * https://www.youtube.com/shorts/nrvl_Uk-XqA hot wheels + knex
 
 ### Sorta competitors?
 https://microcoaster.com/
