@@ -8,6 +8,10 @@ Single rail hot wheels tracks is the cool new thing! Jersey Devil in Six Flags G
 Make a jump rotation vertical and land upside down vertically using magnets, would be a cool demo. Hard to get consistent maybe, but seems cool. Boost the jump
 ![hot_wheels_vertical_jump](https://github.com/nolanhergert/realistic-roller-coaster/assets/377502/e64f4bca-a291-4a6b-b563-5cd6b4e44eb5)
 
+Allows even more creativity and theming
+[![image](https://github.com/nolanhergert/realistic-roller-coaster/assets/377502/9405c1b7-ff63-42ec-81fa-786ca604c670)](https://youtu.be/E67f-D_mg_g?si=EIuhFinHiLT9mDWy&t=485)
+
+Trying to decide between knex and these straw and connector things. Both are going to be cheap, prefer knex though as its easier to place things at points. Need them longer! 
 
 ### Sorta competitors?
 https://microcoaster.com/
