@@ -13,6 +13,7 @@ Allows even more creativity and theming
 
 Trying to decide between knex and these straw and connector things. Both are going to be cheap, prefer knex though as its easier to place things at points. Need them longer!
   * https://www.youtube.com/shorts/nrvl_Uk-XqA hot wheels + knex
+  * Another one, more close up: https://www.youtube.com/watch?v=VF-28k1y99o
 
 ### Sorta competitors?
 https://microcoaster.com/
