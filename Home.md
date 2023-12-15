@@ -29,11 +29,14 @@ https://microcoaster.com/
   * Turn off power after motion with no bumps or changes for ... 10 seconds? Can tweak, don't need physical switch I think. Pushbutton turns it back on
   
 ![auto_power_off](https://github.com/nolanhergert/realistic-roller-coaster/assets/377502/dfabb4e6-b5d3-48bc-ad73-9b2bec52e546)
+
     * Need to have diodes to protect GPIO from pushbutton voltage while cpu is in power off state. It can handle external interrupts when ready for it, but not when power off. 
   * Can make music by compressing normal STEP toggles to arbitrary frequencies (maybe two freqs at once?) and changing M0/M1 to slow down frequency if needed.
   * Control stepper motor current from microcontroller in order to conserve power. Should scale to gravity direction, but might need to detect skips or something and adjust.
   
 ##### Track bump scripts functions
+Program / adjust using RGB LEDs as light sensors, using the phone blasting colors on the screen. Might need a hole / light pipes, plus testing!
+
   * Save to memory slot, restore from memory
   * Go set speed until top of hill, then halt for a little? Various things to program
 
@@ -86,8 +89,11 @@ Off the shelf pipe? Ideally cuttable with scissors (cardboard), but really just 
   * What about straws, specifically unbendable or boba straws? ~~It's just not that permanent.~~ It would be if you found a solid mounting mechanism.
   * https://www.thingiverse.com/thing:5161432, or original. https://www.thingiverse.com/thing:2069128
   * Want to modify so it works for PVC pipe. Final parts with 3/4" PVC pipe is way too thick with enough strength. Even with 1/2" (inner dimension) pipe. Final version should use thinner pipe, like TAP plastics clear acrylic or polycarbonate. Needs to be strong though, and not that flexible. Or, attach them to end of rulers, but need to add more stuff for 3d print (no threading allowed).
-  * Duplos and legos break too easily with strain at top. Knex works, but seems too flexible and too long to set up?
-    * Don't use knockoff k'nex. Not good quality control, joints are too loose: https://www.youtube.com/watch?v=UFrYi2MzXWA
+  * Duplos and legos break too easily with strain at top. 
+  * Knex works, but seems too flexible and too long to set up? Gives angles for free too.
+    * Don't use small k'nex, more easy to kick and break.
+
+
 
 #### Joints
 Are triangles really the strongest shape? Great video...
@@ -111,6 +117,8 @@ Needs to be easily movable by human, yet difficult for weight pushing down or at
   * Thread board (https://www.kickstarter.com/projects/3dprinteracademy/thread-boards-3d-printable-peg-boards-with-a-twist). Don't want to have to twist to remove, right? 
   * A type of "Tooth" adapter might work on normal pegboard, but needs some redoing. 
 ![image](https://github.com/nolanhergert/realistic-roller-coaster/assets/377502/74dfc3b8-c78c-4be6-b278-0bd6a2aa5065)
+
+  * Suction cups on window? Problem is, can't very easily drive car with gravity in a different direction, due to gyro drift. Could do it, but need magnetometer, etc, slightly more expensive part.
 
 ##### Can be tipped
   * Square patch of drawer liner? Works on clear floor, not sure about carpet.
