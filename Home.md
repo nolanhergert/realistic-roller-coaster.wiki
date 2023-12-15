@@ -35,7 +35,7 @@ https://microcoaster.com/
   * Control stepper motor current from microcontroller in order to conserve power. Should scale to gravity direction, but might need to detect skips or something and adjust.
   
 ##### Track bump scripts functions
-Program / adjust using RGB LEDs as light sensors, using the phone blasting colors on the screen. Might need a hole / light pipes, plus testing!
+Program / adjust using RGB LEDs as light sensors, using the phone blasting colors on the screen. Might need a hole / light pipes, plus testing! Otherwise use USB serial when car is docked. Probably fine, 4 pin.
 
   * Save to memory slot, restore from memory
   * Go set speed until top of hill, then halt for a little? Various things to program
