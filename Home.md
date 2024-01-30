@@ -166,6 +166,10 @@ Pogo pins can take 3A, supposedly. That should be good enough assuming the super
 Need to make sure voltages on supercaps are balanced. Easiest (I think) to ensure that no supercap exceeds 2.7v, which you can use a voltage reference for and some NPN/PNP. https://www.sensorsiot.org/simple-and-cheap-way-to-protect-your-super-caps-video-139/. EEVBlog video uses another one, but cheap basic part on JLCPCB is CJ431. $.03, fine, done. Make sure it works the same though!
 
 ### NFET and switcher solution
+Kinda want to do a bi-directional synchronous converter, as I need to buck down from power supply but boost for the motor driver (to overdrive it). But it can be in opposite directions and I think I can share the same parts. However commercial synchronous chips don't generally support bi-directional out of the box apparently. Getting decently far (need a half bridge driver for the fets, since I can only switch an NFET from a uC at 8mA in less than 10Khz), but need a solution for safe low quiescent current and shutoff (driver is 200 uA).
+
+
+#### Others
 From this video: https://youtu.be/trEnwNaEgJ0?t=185. Explained well here too: https://youtu.be/trEnwNaEgJ0?t=1824
 
 The point is the shunt resistor/nfet needs to be appropriately sized so that the capacitor can't continue to charge (pulls all the charging current away from capacitor).
