@@ -1,3 +1,8 @@
+# Track Magnet Wire
+Precision Brand 21039 music wire is cheap. $13 for ~250 feet!. Must be carbon steel and not stainless steel, as I need to use with magnets.
+
+However, not sure if I need it yet...
+
 # Couplings
 Simple way:
 ![image](https://github.com/user-attachments/assets/fef05179-8d34-447a-81b8-32e5953754ec)
