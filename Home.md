@@ -15,9 +15,6 @@ Trying to decide between knex and these straw and connector things. Both are goi
   * https://www.youtube.com/shorts/nrvl_Uk-XqA hot wheels + knex
   * Another one, more close up: https://www.youtube.com/watch?v=VF-28k1y99o
 
-### Sorta competitors?
-https://microcoaster.com/
-
 ### MVP
   * Speed up / slow down section by using 3d printed bump section that you place on the track sides, just above tires and accelerometer detects and interprets. If you really want to push it, something like parameters? Variables: left/right side of track, intensity/smoothness, spacing. But needs to be distinguishable from noise or normal tracsk motion.
 
